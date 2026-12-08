@@ -1,22 +1,24 @@
 class Solution {
-    public int[][] merge(int[][] intervals) {
-        Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0]));
-        List<int[]> mat= new ArrayList();
-        mat.add(intervals[0]);
-        for(int i=1;i<intervals.length;i++)
+    public int[][] merge(int[][] it) {
+    Arrays.sort(it,(a,b)->(a[0]-b[0]));
+    List< int [] > al = new ArrayList<>();
+    al.add(it[0]);
+    
+    for(int i =1 ; i< it.length;i++)
+    {
+        int [] n= al.get(al.size()-1);
+        if(n[1]>=it[i][0])
         {
-            int [] last = mat.get(mat.size()-1);
-            int [] current = intervals[i];
-            if(last[1]>=current[0])
-            {
-                last[1]=Math.max(last[1],current[1]);
-            }
-            else 
-            {
-                mat.add(intervals[i]);
-            }
-            
+            n[1]=Math.max(n[1],it[i][1]);
         }
-        return mat.toArray(new int[0][]);
+        else
+        {
+            al.add(it[i]);
+        }
+    }
+    return  al.toArray( new  int [0][]);
+
+    
+
     }
 }
