@@ -14,15 +14,9 @@ class Solution {
             }
         }
          if(b==false) return new String(pa);
-        for(int j=p.length()-1; j>=l;j--)
-        {
-            if(pa[j]=='a')
-            {
-                pa[j]='b';
-            }
+            pa[p.length()-1]='b';
             return new String(pa);
-        }
-      return "";
+
         
     }
 }
