@@ -12,7 +12,7 @@ class Solution {
             {
                 arr[i]= 0;
             }
-            else if(t[i]<t[st.peek()])
+            else 
             {
               arr[i]=st.peek()-i;
             }
