@@ -18,7 +18,7 @@ class Solution {
             ArrayList<Integer> al = new ArrayList<>();
             for(int j=0 ;j<isConnected[i].length;j++)
             {
-                if( isConnected[i][j]==1)
+                if( isConnected[i][j]==1 && i!=j)
                 {
                     al.add(j);
                 }
