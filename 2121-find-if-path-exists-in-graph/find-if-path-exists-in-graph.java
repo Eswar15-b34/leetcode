@@ -2,7 +2,7 @@ class Solution {
       boolean k =false;
         void ds(ArrayList<ArrayList<Integer>> adj , int node , boolean [] vis  ,int destination )
         {
-            if(node == destination ) k= true;
+            if(node == destination ){ k= true; return;}
             vis[node]=true;
             for(int i : adj.get(node))
             {
