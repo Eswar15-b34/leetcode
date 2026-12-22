@@ -15,8 +15,8 @@ class Solution {
                     zero--;
                     j++;
             }
-            if(zero<=k){
-            mx = Math.max(mx, i-j+1);}
+            
+            mx = Math.max(mx, i-j+1);
         }
         return mx;
     }
